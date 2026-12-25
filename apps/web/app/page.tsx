@@ -191,7 +191,7 @@ export default function Page() {
           </p>
         </div>
         <p className="credit">
-          Built by Julian Munoz. Every patient and surgeon here is made up. <a href={REPO}>Read the code on GitHub</a>
+          Made by Juju. <a href={REPO}>Read the code on GitHub</a>
         </p>
       </footer>
 

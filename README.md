@@ -1,6 +1,6 @@
 # Wheels In
 
-A live operating room board. Think air traffic control, but for surgery.
+A live operating room board. Essentially air traffic control but for surgery.
 
 **[Try the demo](https://julianmunozcarrera.github.io/wheels-in/)** (it runs a whole fake hospital inside your browser tab, no sign up)
 
@@ -8,7 +8,7 @@ A live operating room board. Think air traffic control, but for surgery.
 
 "Wheels in" is the moment the patient rolls into the operating room. Hospitals track it for every case, because a late first case makes the whole day late.
 
-I'm a computer science student on the pre-med track, and I wanted a project that sits right where those two meet. My other projects are machine learning. This one is the opposite: no models, just the kind of engineering that has to be correct when a lot of people touch the same thing at once.
+I'm a cs student that took all pre med prerequisites and so I wanted a project that sits right where those two meet at the intersection. My other projects are machine learning. This one is the opposite and is therefore more full stack development, hence no models, just the kind of engineering that has to be correct when a lot of people touch the same thing at once.
 
 ## What it does
 
@@ -173,7 +173,3 @@ Known limits, on purpose for now:
 - Any room can take any emergency. A real planner would check equipment and staff.
 
 More on these in [docs/DESIGN.md](docs/DESIGN.md).
-
-## License
-
-MIT
